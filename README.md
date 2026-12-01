@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Luis Cruz — Flutter and Full-Stack Developer" width="100%" />
+<a href="#selected-work"><img src="./assets/profile-header.svg" alt="Luis Cruz — Flutter and Full-Stack Developer. View selected projects." width="100%" /></a>
 
-### Building reliable mobile and web products from UX to production
-
-**Flutter & Full-Stack Development · Mobile/Web Architecture · UI/UX · Applied Security**
+### Building mobile and web products from UX to delivery
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luis-io.netlify.app/profile)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-cruz-a9a4763bb/)
@@ -52,6 +50,8 @@ quality of the code and the clarity of the product.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -61,6 +61,7 @@ quality of the code and the clarity of the product.
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
 ![Authentication](https://img.shields.io/badge/Authentication-2E7D32?style=flat-square&logo=auth0&logoColor=white)
@@ -84,6 +85,7 @@ background:
   scalable services.
 - **Cybersecurity:** application security, secure coding, threat awareness, and
   ethical testing fundamentals.
+- **Astro:** exploring content-focused websites.
 
 ## How I approach engineering
 
@@ -115,10 +117,10 @@ teams, and opportunities where thoughtful UX and solid engineering matter.
 ## Sobre mí
 
 Soy **Luis Cruz**, desarrollador Full-Stack y Flutter en Ciudad de México.
-Diseño productos móviles y web con **Flutter y Dart**, UI/UX, APIs REST, Firebase
-y MySQL. Trabajo en flujos que necesitan operar con conectividad intermitente y
-en automatización de datos con **Python**. Sigo profundizando en cloud y
-seguridad de aplicaciones.
+Diseño productos móviles y web con **Flutter, Dart, React y TypeScript**.
+Trabajo con **Node.js**, APIs REST, Firebase y MySQL, y automatizo procesos de
+datos con **Python**. Sigo profundizando en cloud y seguridad de aplicaciones,
+y explorando Astro para sitios de contenido.
 
 ### Proyectos destacados
 
