@@ -1,71 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="320" viewBox="0 0 1024 320" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="376" viewBox="0 0 1120 376" role="img" aria-labelledby="title description">
   <title id="title">Luis Cruz — Flutter and Full-Stack Developer</title>
-  <desc id="description">Dark navy banner with an orbital illustration and the handle @IsLuis-Dev.</desc>
+  <desc id="description">An animated design workspace shows a wireframe, a desktop interface, and a mobile app. Select the cover to explore Luis Cruz’s projects.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#10182a"/>
-      <stop offset=".55" stop-color="#0e1525"/>
-      <stop offset="1" stop-color="#111e37"/>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#171624"/>
+      <stop offset=".56" stop-color="#19172b"/>
+      <stop offset="1" stop-color="#292042"/>
     </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#2966d9" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#2966d9" stop-opacity="0"/>
+    <radialGradient id="workspace-light">
+      <stop stop-color="#8970db" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#8970db" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="8" cy="8" r=".7" fill="#91b3ed" opacity=".16"/>
+    <linearGradient id="preview" x2="1" y2=".6">
+      <stop stop-color="#f9c892"/>
+      <stop offset="1" stop-color="#c99fdf"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r=".9" fill="#b5a0ea" opacity=".23"/>
     </pattern>
-    <radialGradient id="signal-glow">
-      <stop stop-color="#70ffe1" stop-opacity=".65"/>
-      <stop offset="1" stop-color="#70ffe1" stop-opacity="0"/>
-    </radialGradient>
+    <clipPath id="card-art">
+      <rect x="219" y="66" width="229" height="104" rx="9"/>
+    </clipPath>
   </defs>
   <style>
-    .signal { opacity: 0; }
+    .focus, .pointer { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .signal { animation: travel 2.6s linear 160ms both; }
+      .focus { animation: highlight 860ms cubic-bezier(.23, 1, .32, 1) both; }
+      .sketch-focus { animation-delay: .25s; }
+      .desktop-focus { animation-delay: 1.28s; }
+      .mobile-focus { animation-delay: 2.34s; }
+      .pointer { animation: walkthrough 3.5s cubic-bezier(.23, 1, .32, 1) both; }
     }
-    @keyframes travel {
-      0% { opacity: 0; transform: rotate(-18deg); }
-      14% { opacity: 1; }
-      79% { opacity: 1; }
-      100% { opacity: 0; transform: rotate(226deg); }
+    @keyframes highlight {
+      0%, 100% { opacity: 0; }
+      24%, 57% { opacity: 1; }
+    }
+    @keyframes walkthrough {
+      0% { opacity: 0; transform: translate(45px, 206px); }
+      9%, 27% { opacity: 1; transform: translate(76px, 177px); }
+      40%, 57% { opacity: 1; transform: translate(292px, 121px); }
+      70%, 86% { opacity: 1; transform: translate(401px, 213px); }
+      100% { opacity: 0; transform: translate(419px, 220px); }
     }
   </style>
-  <rect width="1024" height="320" fill="url(#background)"/>
-  <ellipse cx="804" cy="154" rx="235" ry="160" fill="url(#halo)"/>
-  <rect x="573" y="22" width="422" height="276" fill="url(#grid)"/>
-  <rect x="12.5" y="12.5" width="999" height="295" rx="12" fill="none" stroke="#7a9dd7" stroke-opacity=".24"/>
-  <path d="M50 70h28" stroke="#74f0d3" stroke-width="3" stroke-linecap="round"/>
-  <g font-family="Menlo, Consolas, monospace">
-    <text x="90" y="77" font-size="20" font-weight="600" fill="#99e8da">@IsLuis-Dev</text>
-    <text x="56" y="265" font-size="17" fill="#8da8d6">MOBILE / WEB / UI–UX</text>
+  <rect x="1" y="1" width="1118" height="374" rx="25" fill="url(#surface)" stroke="#544568" stroke-width="2"/>
+  <ellipse cx="862" cy="173" rx="248" ry="172" fill="url(#workspace-light)"/>
+  <rect x="611" y="22" width="469" height="328" fill="url(#grid)"/>
+  <path d="M578 57v262" stroke="#a792c7" stroke-opacity=".29" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <g font-family="Avenir Next, system-ui, Segoe UI, sans-serif">
+    <text x="60" y="78" fill="#f5c99e" font-family="Menlo, Consolas, monospace" font-size="23">@IsLuis-Dev</text>
+    <text x="56" y="172" fill="#fcf5ed" font-size="100" font-weight="800" letter-spacing="-4">Luis Cruz</text>
+    <text x="61" y="225" fill="#e1d8ef" font-size="35" font-weight="600">Flutter &amp; Full-Stack Developer</text>
+    <rect x="61" y="269" width="240" height="51" rx="12" fill="#f3bd8c"/>
+    <text x="82" y="302" fill="#21182a" font-size="22" font-weight="700">Selected work</text>
+    <path d="M250 295h20m-7-7 7 7-7 7" fill="none" stroke="#21182a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g font-family="Avenir Next, Segoe UI, Arial, sans-serif">
-    <text x="50" y="165" font-size="91" font-weight="900" letter-spacing="-3" fill="#f5f8ff">Luis Cruz</text>
-    <text x="55" y="218" font-size="36" font-weight="600" fill="#b7c8ef">Flutter &amp; Full-Stack Developer</text>
-  </g>
-  <g transform="translate(805 161)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse rx="131" ry="63" transform="rotate(25)" stroke="#608cde" stroke-opacity=".53" stroke-width="1.3"/>
-    <ellipse rx="131" ry="63" transform="rotate(-37)" stroke="#7eb4fb" stroke-opacity=".65" stroke-width="1.4"/>
-    <ellipse rx="131" ry="63" transform="rotate(73)" stroke="#679cec" stroke-opacity=".40" stroke-width="1.3"/>
-    <path d="M86 45 A131 63 0 0 1 -37 60" transform="rotate(-37)" stroke="#95eadb" stroke-opacity=".83" stroke-width="2"/>
-    <path d="M-115 -30 A131 63 0 0 1 -14 -63" transform="rotate(25)" stroke="#8ab7ff" stroke-opacity=".85" stroke-width="1.8"/>
-    <path d="M0-77 67-38V38L0 77-67 38V-38Z" fill="#1c335c" fill-opacity=".72" stroke="#8bb8fb" stroke-width="1.65"/>
-    <path d="M-67-38 0 2 67-38M0 2v75M0-77V2l-67 36M0 2l67 36" stroke="#a9d0ff" stroke-opacity=".48" stroke-width="1.2"/>
-    <path d="M0-29 32-10v30L0 40-32 20v-30Z" fill="#132543" stroke="#87e7cf" stroke-width="1.7"/>
-    <path d="M-15-8-25 5l10 13M3-10-4 20m18-28L24 5 14 18" stroke="#a5f7e2" stroke-width="2.5"/>
-    <g fill="#abd4ff" stroke="#182e51" stroke-width="2">
-      <circle cy="-77" r="3.4"/><circle cx="67" cy="38" r="3.4"/><circle cx="-67" cy="38" r="3.4"/>
+
+  <g transform="translate(608 33)" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-9 89 187)">
+      <rect x="6" y="96" width="177" height="184" rx="12" fill="#242038" stroke="#82729a" stroke-width="1.5"/>
+      <path d="M25 134h128M26 263h105" stroke="#86729f" stroke-opacity=".66"/>
+      <text x="24" y="121" fill="#ded0f1" font-family="Menlo, Consolas, monospace" font-size="15">WIREFRAME</text>
+      <rect x="29" y="152" width="71" height="94" rx="7" fill="none" stroke="#baa8d2" stroke-dasharray="4 4" stroke-width="1.45"/>
+      <rect x="40" y="171" width="49" height="35" rx="3" fill="#413451" stroke="#ac97c4" stroke-width="1.15"/>
+      <path d="M44 200l10-10 7 7 14-12 10 11M42 218h28m-28 9h42m-42 8h18" fill="none" stroke="#d7c6e6" stroke-width="1.4"/>
+      <path d="M108 173h29m-29 12h20m-20 31h27m-27 11h18" stroke="#9b87b6" stroke-opacity=".67" stroke-width="1.4"/>
+      <rect class="focus sketch-focus" x="26" y="149" width="77" height="100" rx="9" fill="none" stroke="#ffd2a4" stroke-width="2.4"/>
     </g>
-    <circle cx="-73" cy="-19" r="3.3" fill="#76e9d5"/>
-    <circle cx="-115" cy="-15" r="3.3" fill="#8bbdfa"/>
-    <circle cx="41" cy="98" r="3.3" fill="#708de9"/>
-    <path d="M-161-65h8m-4-4v8m299 1h8m-4-4v8m-25 146h8m-4-4v8" stroke="#7c9bd0" stroke-opacity=".53"/>
-    <g transform="rotate(-37) scale(1 .481)">
-      <g class="signal">
-        <circle cx="131" r="30" fill="url(#signal-glow)"/>
-        <circle cx="131" r="4.6" fill="#bafff1"/>
-      </g>
+
+    <rect x="121" y="26" width="361" height="216" rx="15" fill="#0f0d1a" opacity=".48"/>
+    <rect x="114" y="19" width="361" height="216" rx="15" fill="#201a31" stroke="#b6a1da" stroke-opacity=".82" stroke-width="1.5"/>
+    <path d="M114 48h361" stroke="#715e8e" stroke-opacity=".78"/>
+    <circle cx="133" cy="34" r="3.4" fill="#f1bb93"/>
+    <circle cx="147" cy="34" r="3.4" fill="#b59dcc"/>
+    <circle cx="161" cy="34" r="3.4" fill="#65527d"/>
+    <rect x="222" y="29" width="129" height="10" rx="5" fill="#382b4b"/>
+    <path d="M237 34h37m6 0h25" stroke="#866e9d" stroke-width="1.5"/>
+    <rect x="130" y="65" width="72" height="152" rx="8" fill="#2b233e"/>
+    <rect x="140" y="78" width="22" height="20" rx="5" fill="#b5a2f3"/>
+    <path d="M147 89l4-5 4 5-4 4z" fill="#302248"/>
+    <rect x="140" y="110" width="52" height="15" rx="4" fill="#50416a"/>
+    <path d="M146 117h29m-29 21h37m-37 14h27m-27 14h31m-31 14h22" stroke="#c5b5d9" stroke-opacity=".74" stroke-width="2"/>
+    <rect x="219" y="66" width="229" height="104" rx="9" fill="url(#preview)"/>
+    <g clip-path="url(#card-art)">
+      <circle cx="416" cy="91" r="35" fill="#ffdfa9"/>
+      <circle cx="416" cy="91" r="22" fill="none" stroke="#93658a" stroke-opacity=".44"/>
+      <path d="M310 171l64-52 32 24 33-33 45 61z" fill="#87629f" opacity=".77"/>
+      <path d="M329 171l51-25 33 15 32-26 34 36z" fill="#5a416e" opacity=".84"/>
+    </g>
+    <path d="M237 96h77m-77 14h53" stroke="#4a3153" stroke-width="4"/>
+    <rect x="237" y="130" width="61" height="15" rx="7.5" fill="#4a3153"/>
+    <path d="M248 138h27" stroke="#ffdeba" stroke-width="1.9"/>
+    <rect x="219" y="182" width="105" height="35" rx="7" fill="#352947"/>
+    <rect x="333" y="182" width="115" height="35" rx="7" fill="#352947"/>
+    <path d="M231 205l12-8 12 4 15-9 13 6 14-7m48 12h42" fill="none" stroke="#bfabf0" stroke-width="1.8"/>
+    <rect class="focus desktop-focus" x="216" y="63" width="235" height="110" rx="12" fill="none" stroke="#ffdfaa" stroke-width="2.6"/>
+
+    <rect x="357" y="105" width="124" height="225" rx="23" fill="#100d1b" opacity=".56"/>
+    <rect x="347" y="96" width="124" height="225" rx="23" fill="#20182f" stroke="#cebaef" stroke-width="2"/>
+    <rect x="353" y="102" width="112" height="213" rx="18" fill="#302343"/>
+    <rect x="391" y="111" width="37" height="5.5" rx="2.75" fill="#141020"/>
+    <path d="M366 133h49m-49 9h30" stroke="#e3d4ec" stroke-width="2.5"/>
+    <rect x="363" y="153" width="92" height="61" rx="10" fill="#a98ada"/>
+    <path d="M374 194l13-13 11 6 13-19 10 6 13-8 10 4" fill="none" stroke="#2d2047" stroke-width="2.7"/>
+    <circle cx="444" cy="170" r="3.4" fill="#ffdeb1" stroke="#3d2e54" stroke-width="1.3"/>
+    <rect x="363" y="224" width="92" height="43" rx="9" fill="#47365d"/>
+    <rect x="373" y="234" width="21" height="22" rx="6" fill="#f0bc93"/>
+    <path d="M378 245l4 4 6-8m14 1h39m-39 8h24" fill="none" stroke="#efdaf2" stroke-width="1.7"/>
+    <path d="M378 245l4 4 6-8" fill="none" stroke="#433052" stroke-width="1.7"/>
+    <path d="M365 279h89m-68 23h45" stroke="#a891bb" stroke-opacity=".69" stroke-width="1.6"/>
+    <circle cx="378" cy="289" r="3" fill="#f3bd8c"/>
+    <circle cx="408" cy="289" r="3" fill="#a992c2"/>
+    <circle cx="438" cy="289" r="3" fill="#a992c2"/>
+    <rect class="focus mobile-focus" x="360" y="221" width="98" height="49" rx="11" fill="none" stroke="#ffd0a4" stroke-width="2.6"/>
+
+    <g class="pointer" fill="#fff2dc" stroke="#2b2039" stroke-width="1.7">
+      <path d="M0 0l19 13-8 2 5 8-4 2-5-8-5 6z"/>
     </g>
   </g>
 </svg>
