@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#selected-work"><img src="./assets/profile-header.svg" alt="Luis Cruz — Flutter and Full-Stack Developer. View selected projects." width="100%" /></a>
+<a href="#selected-work"><img src="./assets/profile-header.svg?rev=8d3a53e" alt="Luis Cruz — Flutter and Full-Stack Developer. View selected projects." width="100%" /></a>
 
 ### Building mobile and web products from UX to delivery
 
